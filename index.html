@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechPulse | Digital Innovation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            Tech<span>Pulse</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#features">Features</a>
+            </li>
+
+            <li>
+                <a href="#stats">Stats</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <button id="themeBtn" class="theme-btn">
+            🌙
+        </button>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="tag">NEXT GENERATION TECHNOLOGY</p>
+
+        <h1>
+            Build. Innovate.
+            <span>Transform.</span>
+        </h1>
+
+        <p>
+            TechPulse creates modern digital solutions
+            that help businesses grow faster and smarter.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#features" class="btn">
+                Explore
+            </a>
+
+            <button class="btn outline" id="openModal">
+                Get Started
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SLIDER -->
+
+<section class="slider-section">
+
+    <p class="tag">LATEST PROJECTS</p>
+
+    <h2>Our Creative Work</h2>
+
+    <div class="slider">
+
+        <div class="slide active">
+            <div>
+                <h3>AI Solutions</h3>
+                <p>Smart technology for modern businesses.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div>
+                <h3>Cloud Systems</h3>
+                <p>Reliable and scalable cloud experiences.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div>
+                <h3>Web Experiences</h3>
+                <p>Beautiful and responsive digital products.</p>
+            </div>
+        </div>
+
+        <button class="prev" id="prevBtn">❮</button>
+        <button class="next" id="nextBtn">❯</button>
+
+    </div>
+
+    <div class="dots" id="dots"></div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section id="features" class="section">
+
+    <p class="tag">WHAT WE OFFER</p>
+
+    <h2>Powerful Digital Solutions</h2>
+
+    <div class="cards">
+
+        <article class="card">
+            <div class="icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>
+                Build smarter products using modern
+                AI technologies.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="icon">☁️</div>
+            <h3>Cloud Technology</h3>
+            <p>
+                Flexible cloud systems designed
+                for growing businesses.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>
+                Modern responsive websites that
+                work on every device.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- COUNTERS -->
+
+<section id="stats" class="stats-section">
+
+    <div class="stat">
+        <h2 class="counter" data-target="150">0</h2>
+        <p>Projects</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="80">0</h2>
+        <p>Clients</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="25">0</h2>
+        <p>Countries</p>
+    </div>
+
+    <div class="stat">
+        <h2 class="counter" data-target="98">0</h2>
+        <p>Success Rate %</p>
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+    <p class="tag">CONTACT US</p>
+
+    <h2>Let's Work Together</h2>
+
+    <form id="contactForm" class="contact-form">
+
+        <div>
+            <label>Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name">
+
+            <small id="nameError"></small>
+        </div>
+
+
+        <div>
+            <label>Email</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email">
+
+            <small id="emailError"></small>
+        </div>
+
+
+        <div>
+            <label>Phone</label>
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="10 digit phone number">
+
+            <small id="phoneError"></small>
+        </div>
+
+
+        <div>
+            <label>Message</label>
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Your message"></textarea>
+
+            <small id="messageError"></small>
+        </div>
+
+
+        <button class="btn" type="submit">
+            Submit
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <button class="close" id="closeModal">
+            ×
+        </button>
+
+        <h2>Welcome to TechPulse 🚀</h2>
+
+        <p>
+            Ready to transform your business with
+            modern technology?
+        </p>
+
+        <button class="btn" id="modalAction">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn" class="top-btn">
+    ↑
+</button>
+
+
+<footer>
+
+    <p>
+        © 2026 TechPulse. Built with Vanilla JavaScript.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
